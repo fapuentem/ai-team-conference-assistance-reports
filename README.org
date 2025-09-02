@@ -15,14 +15,12 @@
   :END:
 
 - Goal (why we attend):
-
   * [ ]
-- Success criteria:
 
+- Success criteria:
   * [ ]
 
 * Agenda (quick list)
-
 - 09:00  %^{Session 1 title} — %^{Speaker}
 - 11:00
 - 14:00
@@ -46,7 +44,6 @@
 ** (duplicate for each session)
 
 * Key Takeaways (event-wide)
-
 - Top 3 insights:
   1.
   2.
@@ -56,6 +53,7 @@
 * Actions
 ** TODO Share 5-bullet summary with team
 DEADLINE: <YYYY-MM-DD>
+
 ** TODO Schedule 30‑min knowledge share
 SCHEDULED: <YYYY-MM-DD Day 15:00>
 
