@@ -1,0 +1,76 @@
+#+TITLE: Simple Conference/Webinar Notes
+#+AUTHOR: YOUR_NAME
+#+DATE: <YYYY-MM-DD>
+#+FILETAGS: :event:
+
+* Event
+  :PROPERTIES:
+  :NAME:     %^{Event name}
+  :TYPE:     %^{Type|Conference|Webinar}
+  :DATES:    %^{Dates}
+  :LOCATION: %^{City/Online}
+  :URL:      %^{URL}
+  :TEAM:     %^{Who attended}
+  :ID:       %(org-id-new)
+  :END:
+
+- Goal (why we attend):
+
+  * [ ]
+- Success criteria:
+
+  * [ ]
+
+* Agenda (quick list)
+
+- 09:00  %^{Session 1 title} — %^{Speaker}
+- 11:00
+- 14:00
+
+* Sessions
+** %^{Session title}
+:PROPERTIES:
+:WHEN:  %^{When}
+:SPEAKER: %^{Speaker}
+:LINK:  %^{Slides/Replay}
+:END:
+
+- Key takeaways (≤3):
+  1.
+  2.
+  3.
+
+- Next step:
+  * [ ]
+
+** (duplicate for each session)
+
+* Key Takeaways (event-wide)
+
+- Top 3 insights:
+  1.
+  2.
+  3.
+- Risks / cautions:
+
+* Actions
+** TODO Share 5-bullet summary with team
+DEADLINE: <YYYY-MM-DD>
+** TODO Schedule 30‑min knowledge share
+SCHEDULED: <YYYY-MM-DD Day 15:00>
+
+** TODO Try \<tool/idea> on <project>
+
+* Contacts (if any)
+  | Name | Company | Topic | Contact |
+  |------|---------|-------|---------|
+  |      |         |       |         |
+
+* Links & Files
+- Slides:
+- Replay:
+- Docs/Blog:
+
+* Outcome (1–2 lines)
+- Was it worth it? Why / why not:
+- Follow-up status:
